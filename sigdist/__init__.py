@@ -11,7 +11,7 @@ Core modules:
 from .distance import SignatureDistance
 from . import losses, generators
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 __all__ = [
     "SignatureDistance",
     "losses", "generators",
